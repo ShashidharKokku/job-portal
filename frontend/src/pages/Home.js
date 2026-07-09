@@ -5,7 +5,7 @@ import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import JobCard from "../components/JobCard";
 
-const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5001/api";
+const API_URL = process.env.REACT_APP_API_URL || "https://job-portal-backend-potl.onrender.com";
 
 const Home = () => {
   // State to hold the featured jobs fetched from the backend
