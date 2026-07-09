@@ -5,7 +5,7 @@
 import React, { useState, useEffect } from "react";
 import JobCard from "../components/JobCard";
 
-const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000/api";
+const API_URL = process.env.REACT_APP_API_URL || "https://job-portal-backend-potl.onrender.com";
 
 const Jobs = () => {
   const [jobs, setJobs] = useState([]);
