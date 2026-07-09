@@ -1,0 +1,485 @@
+/* App.css - styling for the whole Job Portal app (plain CSS3 only) */
+
+/* ============ Layout ============ */
+.main-content {
+  min-height: calc(100vh - 64px);
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+/* ============ Navbar ============ */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a2b4c;
+  padding: 1rem 2rem;
+  flex-wrap: wrap;
+}
+
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.navbar-logo span {
+  color: #4da3ff;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 1.3rem;
+  flex-wrap: wrap;
+}
+
+.navbar-links a,
+.navbar-links .btn-link {
+  color: #e5e9f0;
+  font-size: 0.95rem;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.navbar-links a:hover,
+.navbar-links .btn-link:hover {
+  color: #4da3ff;
+}
+
+.navbar-username {
+  color: #9fb3d1;
+  font-size: 0.9rem;
+}
+
+.btn-nav-primary {
+  background-color: #4da3ff;
+  color: #ffffff !important;
+  padding: 0.45rem 1rem;
+  border-radius: 6px;
+}
+
+.btn-nav-primary:hover {
+  background-color: #337fd6;
+}
+
+/* ============ Hero Section ============ */
+.hero {
+  text-align: center;
+  background: linear-gradient(135deg, #1a2b4c, #34568b);
+  color: #ffffff;
+  padding: 4rem 2rem;
+  border-radius: 12px;
+  margin-bottom: 3rem;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.05rem;
+  color: #dbe4f5;
+  max-width: 600px;
+  margin: 0 auto 1.8rem auto;
+}
+
+.btn-hero {
+  display: inline-block;
+  background-color: #4da3ff;
+  color: #ffffff;
+  padding: 0.75rem 1.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.btn-hero:hover {
+  background-color: #337fd6;
+}
+
+/* ============ Featured / Job Grid ============ */
+.featured-jobs h2,
+.jobs-page h2,
+.applied-jobs-page h2 {
+  margin-bottom: 1.5rem;
+  color: #1a2b4c;
+}
+
+.job-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ============ Job Card ============ */
+.job-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e6ec;
+  border-radius: 10px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.job-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transform: translateY(-3px);
+}
+
+.job-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.job-card-header h3 {
+  font-size: 1.1rem;
+  color: #1a2b4c;
+}
+
+.job-company {
+  font-weight: 600;
+  color: #4da3ff;
+}
+
+.job-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: #5c6b80;
+  margin: 0.3rem 0;
+}
+
+.job-description-preview {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.btn-view-details {
+  align-self: flex-start;
+  margin-top: 0.5rem;
+  background-color: #1a2b4c;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  transition: background-color 0.2s ease;
+}
+
+.btn-view-details:hover {
+  background-color: #34568b;
+}
+
+/* ============ Job Type Badges ============ */
+.job-type-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 20px;
+  white-space: nowrap;
+  color: #ffffff;
+  background-color: #6c757d;
+}
+
+.job-type-Full-time { background-color: #2e8b57; }
+.job-type-Part-time { background-color: #d18700; }
+.job-type-Internship { background-color: #4da3ff; }
+.job-type-Remote { background-color: #8a63d2; }
+.job-type-Contract { background-color: #c0392b; }
+
+/* ============ Filter Bar (Jobs Page) ============ */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.8rem;
+}
+
+.filter-input,
+.filter-select {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #ccd3dc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  flex: 1;
+  min-width: 180px;
+}
+
+.btn-clear {
+  background-color: #e2e6ec;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #333;
+}
+
+.btn-clear:hover {
+  background-color: #d3d9e0;
+}
+
+/* ============ Auth Forms (Login/Register) ============ */
+.auth-page {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 0;
+}
+
+.auth-form {
+  background-color: #ffffff;
+  border: 1px solid #e2e6ec;
+  border-radius: 10px;
+  padding: 2.2rem;
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-form h2 {
+  text-align: center;
+  color: #1a2b4c;
+  margin-bottom: 1.5rem;
+}
+
+.auth-form label {
+  font-size: 0.85rem;
+  margin-bottom: 0.3rem;
+  margin-top: 0.9rem;
+  color: #444;
+}
+
+.auth-form input {
+  padding: 0.65rem 0.9rem;
+  border: 1px solid #ccd3dc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.auth-form input:focus {
+  outline: none;
+  border-color: #4da3ff;
+}
+
+.btn-auth {
+  margin-top: 1.6rem;
+  background-color: #4da3ff;
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.btn-auth:hover {
+  background-color: #337fd6;
+}
+
+.btn-auth:disabled {
+  background-color: #9fc4ec;
+  cursor: not-allowed;
+}
+
+.auth-switch {
+  text-align: center;
+  font-size: 0.85rem;
+  margin-top: 1.2rem;
+  color: #555;
+}
+
+.auth-switch a {
+  color: #4da3ff;
+  font-weight: 600;
+}
+
+/* ============ Job Details Page ============ */
+.job-details-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e6ec;
+  border-radius: 10px;
+  padding: 2rem;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.job-details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.job-details-header h2 {
+  color: #1a2b4c;
+}
+
+.job-details-card h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #1a2b4c;
+}
+
+.requirements-list li {
+  list-style: disc;
+  margin-left: 1.3rem;
+  margin-bottom: 0.3rem;
+}
+
+.btn-apply {
+  margin-top: 1.8rem;
+  background-color: #2e8b57;
+  color: #ffffff;
+  border: none;
+  padding: 0.8rem 1.8rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.btn-apply:hover {
+  background-color: #26714a;
+}
+
+.btn-apply:disabled {
+  background-color: #8fbfa4;
+  cursor: not-allowed;
+}
+
+.hint-text {
+  margin-top: 0.6rem;
+  font-size: 0.85rem;
+  color: #888;
+}
+
+/* ============ Applied Jobs Page ============ */
+.applied-jobs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.applied-job-item {
+  background-color: #ffffff;
+  border: 1px solid #e2e6ec;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.applied-job-item h3 {
+  color: #1a2b4c;
+}
+
+.job-meta-inline {
+  font-size: 0.85rem;
+  color: #5c6b80;
+}
+
+.applied-job-status {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+}
+
+.status-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.7rem;
+  border-radius: 20px;
+  color: #ffffff;
+  background-color: #4da3ff;
+}
+
+.status-Applied { background-color: #4da3ff; }
+.status-UnderReview { background-color: #d18700; }
+.status-Rejected { background-color: #c0392b; }
+.status-Selected { background-color: #2e8b57; }
+
+.applied-date {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  background-color: #ffffff;
+  border-radius: 10px;
+  border: 1px dashed #ccd3dc;
+}
+
+.empty-state p {
+  margin-bottom: 1rem;
+  color: #666;
+}
+
+/* ============ Utility Text ============ */
+.loading-text {
+  text-align: center;
+  color: #666;
+  padding: 1.5rem 0;
+}
+
+.error-text {
+  color: #c0392b;
+  background-color: #fdecea;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 0.8rem;
+  font-size: 0.9rem;
+}
+
+.success-text {
+  color: #1e7e42;
+  background-color: #e7f7ec;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 0.8rem;
+  font-size: 0.9rem;
+}
+
+/* ============ Responsive ============ */
+@media (max-width: 640px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .job-details-header {
+    flex-direction: column;
+  }
+
+  .applied-job-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .applied-job-status {
+    align-items: flex-start;
+    text-align: left;
+  }
+}
