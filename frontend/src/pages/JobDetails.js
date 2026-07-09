@@ -6,7 +6,7 @@ import React, { useState, useEffect, useContext } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { AuthContext } from "../context/AuthContext";
 
-const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000/api";
+const API_URL = process.env.REACT_APP_API_URL || "https://job-portal-backend-potl.onrender.com";
 
 const JobDetails = () => {
   const { id } = useParams(); // grabs the ":id" part from the URL, e.g. /jobs/123
