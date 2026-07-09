@@ -5,7 +5,7 @@ import React, { useState, useContext } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { AuthContext } from "../context/AuthContext";
 
-const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000/api";
+const API_URL = process.env.REACT_APP_API_URL || "https://job-portal-backend-potl.onrender.com";
 
 const Login = () => {
   const [formData, setFormData] = useState({ email: "", password: "" });
